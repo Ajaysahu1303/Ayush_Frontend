@@ -7,11 +7,52 @@
   pointer-events: none;
 }
 
+.emp1{
+  font-weight: bolder;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size:x-large;
+  color: grey;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
   }
 }
+.img1 {
+
+  height: 100px;
+  width: 250px;
+  margin-right: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.img1:hover {
+  transform: scale(1.05);  
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); 
+  cursor: pointer;
+} 
+
+.b_1 {
+  transform: scale(1.05);  
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); 
+  cursor: pointer;
+}
+
+/* .btn{
+  font-weight: bolder;
+  color: #282c34;
+} */
+
+.btn:hover{
+  /* color: #282c34; */
+  background-color: light greenyellow;
+  font-weight: bolder;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); 
+
+}
+
+
 
 .App-header {
   background-color: #282c34;
@@ -27,6 +68,9 @@
 .App-link {
   color: #61dafb;
 }
+.category{
+  width: 20px;
+}
 
 @keyframes App-logo-spin {
   from {
@@ -36,3 +80,6 @@
     transform: rotate(360deg);
   }
 }
+ button:hover{
+    background: #282c34;
+ }
